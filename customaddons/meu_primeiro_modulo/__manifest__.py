@@ -1,0 +1,7 @@
+{
+    "name": "Meu primeiro módulo",
+    "description": "meu primeiro módulo",
+    "summary": "meu primeiro módulo que faz nada",
+    "author": "Ana Beatriz Berbel",
+    "depends": ["base"]
+}
